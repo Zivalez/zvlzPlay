@@ -215,10 +215,10 @@
     },
     {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/kuronime.png",
-        "fileHash": "sha256-54fadcc3cd9986cc0f78668afca5dc0fc953f5a68077cbedabdf08ba8f355f55",
+        "fileHash": "sha256-b8a6c25e3b4d73600087c148dcac842cd2079ec982f73e592ea711696c5b4575",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 29736,
+        "fileSize": 28906,
         "status": 1,
         "language": "id",
         "authors": [
