@@ -307,10 +307,10 @@
     },
     {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/nontonanimeid.png",
-        "fileHash": "sha256-bdde48c977e731085b6946bdd54260ba1f9e72633c32f33005634bd3fd3b56b7",
+        "fileHash": "sha256-e93825ca401d344e6d237b9d4e7fea3730d3fc8368b73262ece427cc2f56dd9b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 35916,
+        "fileSize": 35955,
         "status": 1,
         "language": "id",
         "authors": [
