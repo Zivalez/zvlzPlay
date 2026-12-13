@@ -107,7 +107,7 @@
     },
     {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/idlix.png",
-        "fileHash": "sha256-35a138d2e7c6361b892ee35eda2eda04aa0979eebd82a7b796728ee29c49ad83",
+        "fileHash": "sha256-446397e3093bd33478b0510250648b31615ad1e186ab30a388895145900b43e0",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
         "fileSize": 68055,
@@ -124,7 +124,7 @@
             "AsianDrama",
             "Anime"
         ],
-        "version": 21,
+        "version": 22,
         "internalName": "Idlix",
         "description": "Nonton Film & Series Streaming Idlix Subtitle Indonesia",
         "url": "https://cloudstream.zvlz.my.id/builds/Idlix.cs3",
@@ -192,10 +192,10 @@
     },
     {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/kuramanime.png",
-        "fileHash": "sha256-dd508b2121e65d6d818e4a046a06f5d59f21ef763ea34d8793ebed720f49798c",
+        "fileHash": "sha256-68b6ce9fe6b2fbd0498675de3f80973d3ae8fc277d7633f6411321b23b2f9d61",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 34126,
+        "fileSize": 34127,
         "status": 1,
         "language": "id",
         "authors": [
@@ -207,7 +207,7 @@
             "Donghua",
             "OVA"
         ],
-        "version": 9,
+        "version": 10,
         "internalName": "Kuramanime",
         "description": "Anime, Donghua, Movie Sub Indo Terlengkap & Terupdate",
         "url": "https://cloudstream.zvlz.my.id/builds/Kuramanime.cs3",
@@ -329,10 +329,10 @@
     },
     {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/otakudesu.png",
-        "fileHash": "sha256-2963d11d254f91d22ebf6437df07c1d510a163c27af5e29e317243d8101f1ae1",
+        "fileHash": "sha256-1b813607075588bcb87ef873d35b522e2a5f9076d2652a8849fc9638202b9974",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 35731,
+        "fileSize": 35748,
         "status": 1,
         "language": "id",
         "authors": [
@@ -343,7 +343,7 @@
             "Anime",
             "OVA"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "Otakudesu",
         "description": "Streaming Anime Sub Indo",
         "url": "https://cloudstream.zvlz.my.id/builds/Otakudesu.cs3",
