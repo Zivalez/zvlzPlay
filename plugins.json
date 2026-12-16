@@ -192,10 +192,10 @@
     },
     {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/kuramanime.png",
-        "fileHash": "sha256-68b6ce9fe6b2fbd0498675de3f80973d3ae8fc277d7633f6411321b23b2f9d61",
+        "fileHash": "sha256-8fcd6ecbd08875ad525e3ea6ee5968a4566532cfeb7a67f530040983ce010265",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 34127,
+        "fileSize": 34129,
         "status": 1,
         "language": "id",
         "authors": [
@@ -207,7 +207,7 @@
             "Donghua",
             "OVA"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "Kuramanime",
         "description": "Anime, Donghua, Movie Sub Indo Terlengkap & Terupdate",
         "url": "https://cloudstream.zvlz.my.id/builds/Kuramanime.cs3",
