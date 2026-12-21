@@ -215,10 +215,10 @@
     },
     {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/kuronime.png",
-        "fileHash": "sha256-b8a6c25e3b4d73600087c148dcac842cd2079ec982f73e592ea711696c5b4575",
+        "fileHash": "sha256-1ac92272312b2bcb7ebbdab67f694d8f381731d1a4d62a69409b8cb30e233848",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 28906,
+        "fileSize": 35826,
         "status": 1,
         "language": "id",
         "authors": [
@@ -229,7 +229,7 @@
             "Anime",
             "OVA"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "Kuronime",
         "description": "Anime Subtitle Indonesia",
         "url": "https://cloudstream.zvlz.my.id/builds/Kuronime.cs3",
