@@ -96,15 +96,15 @@ Kalau diminta nama, boleh dikosongkan atau diisi apa saja, misalnya `zvlzPlay`.
 ## Daftar Provider
 
 > [!NOTE]
-> **Health Check** · Terakhir dicek: **2026-12-25 02:14 WIB**
+> **Health Check** · Terakhir dicek: **2026-12-25 11:10 WIB**
 >
 > Setiap cek dijalankan 5 kali dengan judul yang berbeda, diambil acak dari katalog provider. Cek dinyatakan lolos kalau setidaknya satu percobaan berhasil. Ini cek terjadwal tiap 12 jam, bukan pemantauan terus-menerus.
 
 Seperti tes provider di aplikasi CloudStream, cek links menguji judul asli: kalau link kelima judul itu mati semua, provider dinyatakan gagal, walaupun judul lain mungkin masih bisa diputar.
 
-- **Status Check:** 🟢 artinya kelima percobaan lolos, 🟡 artinya sebagian percobaan gagal tapi setidaknya satu lolos, 🔴 artinya kelima percobaan gagal, 🔵 artinya provider itu belum di-cover checker.
-- **Health:** persentase dari 4 cek yang lolos (cek kuning tetap dihitung lolos).
-- **Condition:** jumlah percobaan yang lolos dari 5 percobaan, hanya ditampilkan untuk cek yang tidak sempurna. "Links 4/5" artinya 4 dari 5 judul lolos.
+- **Status Check:** 🟢 artinya kelima percobaan lolos, 🟡 artinya sebagian percobaan gagal tapi setidaknya satu lolos, 🔴 artinya semua percobaan yang bisa diverifikasi gagal, 🟠 artinya checker diblokir proteksi bot dan tidak bisa memverifikasi cek ini, yang bukan berarti provider mati untuk pengguna aplikasi, 🔵 artinya provider itu belum di-cover checker.
+- **Health:** persentase cek yang bisa diverifikasi dan lolos (cek kuning tetap dihitung lolos; cek 🟠 yang belum terverifikasi tidak dihitung, dan health tampil — kalau tidak ada yang bisa diverifikasi).
+- **Condition:** jumlah percobaan yang lolos dari 5 percobaan, hanya ditampilkan untuk cek yang tidak sempurna. "Links 4/5" artinya 4 dari 5 judul lolos. "Links belum terverifikasi" artinya checker tidak bisa memverifikasi links sama sekali.
 
 > [!NOTE]
 > *Auto-repair:* Cek yang gagal otomatis didiagnosis, diperbaiki, dan dicek ulang, hanya untuk provider **Aktif**. Provider yang **Tidak Diurus Lagi** hanya dicek, tidak pernah diperbaiki.
@@ -113,14 +113,14 @@ Seperti tes provider di aplikasi CloudStream, cek links menguji judul asli: kala
 
 | Provider | Status Check | Health | Kondisi |
 | :--- | :--- | :---: | :---: |
-| **Idlix** <br> <sub>Movie, TV Series, Drama Asia, Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🔴 Links</sub> | `▰▰▰▱`<br> **75%** | Links 0/2 |
-| **Samehadaku** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | — |
+| **Idlix** <br> <sub>Movie, TV Series, Drama Asia, Anime</sub> | <sub>🟢 Home <br> 🟡 Search <br> 🟢 Detail <br> 🟠 Links</sub> | `▰▰▰▰`<br> **100%** | Search 4/5 <br> Links belum terverifikasi |
+| **Samehadaku** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟡 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | Search 4/5 |
 | **Otakudesu** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | — |
 | **Alqanime** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟡 Links</sub> | `▰▰▰▰`<br> **100%** | Links 4/5 |
-| **Nontonanimeid** <br> <sub>Anime</sub> | <sub>🔴 Home <br> 🔴 Search <br> 🔴 Detail <br> 🔵 Links</sub> | `▱▱▱▱`<br> **0%** | Home 0/10 <br> Search 0/4 <br> Detail 0/1 |
+| **Nontonanimeid** <br> <sub>Anime</sub> | <sub>🟠 Home <br> 🟠 Search <br> 🟠 Detail <br> 🟠 Links</sub> | `▱▱▱▱`<br> **—** | Home belum terverifikasi <br> Search belum terverifikasi <br> Detail belum terverifikasi <br> Links belum terverifikasi |
 | **Kuramanime** <br> <sub>Anime, Donghua</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | — |
-| **Sokuja** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | — |
-| **Kuronime** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟡 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | Detail 4/5 |
+| **Sokuja** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟡 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | Search 4/5 |
+| **Kuronime** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | — |
 
 ### Tidak Diurus Lagi
 
@@ -129,16 +129,16 @@ Seperti tes provider di aplikasi CloudStream, cek links menguji judul asli: kala
 
 | Provider | Status Check | Health | Kondisi |
 | :--- | :--- | :---: | :---: |
-| **LayarKaca** <br> <sub>Movie, TV Series, Drama Asia, Anime Movie</sub> | <sub>🟡 Home <br> 🔴 Search <br> 🔴 Detail <br> 🔵 Links</sub> | `▰▱▱▱`<br> **25%** | Home 5/10 <br> Search 0/5 <br> Detail 0/5 |
+| **LayarKaca** <br> <sub>Movie, TV Series, Drama Asia, Anime Movie</sub> | <sub>🟠 Home <br> 🔴 Search <br> 🔴 Detail <br> 🔵 Links</sub> | `▰▱▱▱`<br> **33%** | Home 5/10, 5 belum terverifikasi <br> Search 0/5, 5 belum terverifikasi <br> Detail 0/5, 5 belum terverifikasi |
 | **Dramacool** <br> <sub>Drama Asia, Variety Show</sub> | <sub>🔴 Home <br> 🔴 Search <br> 🔵 Detail <br> 🔵 Links</sub> | `▱▱▱▱`<br> **0%** | Home 0/10 <br> Search 0/4 |
-| **Gomunime** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟡 Links</sub> | `▰▰▰▰`<br> **100%** | Links 1/5 |
+| **Gomunime** <br> <sub>Anime</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟡 Links</sub> | `▰▰▰▰`<br> **100%** | Links 2/5 |
 | **Winbu** <br> <sub>Anime, Donghua</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | — |
 | **Zoronime** <br> <sub>Anime</sub> | <sub>🔴 Home <br> 🔴 Search <br> 🔵 Detail <br> 🔵 Links</sub> | `▱▱▱▱`<br> **0%** | Home 0/10 <br> Search 0/4 |
 | **Twitch** <br> <sub>Live Streamer Global</sub> | <sub>🟢 Home <br> 🟢 Search <br> 🟢 Detail <br> 🟢 Links</sub> | `▰▰▰▰`<br> **100%** | — |
-| **Loklok** <br> <sub>Movie, TV Series</sub> | <sub>🔴 Home <br> 🔴 Search <br> 🔵 Detail <br> 🔵 Links</sub> | `▱▱▱▱`<br> **0%** | Home 0/5 <br> Search 0/4 |
-| **Moviebox** <br> <sub>Movie, TV Series, Anime, Drama Asia</sub> | <sub>🟢 Home <br> 🔴 Search <br> 🔴 Detail <br> 🔵 Links</sub> | `▰▱▱▱`<br> **25%** | Search 0/5 <br> Detail 0/5 |
-| **Pencurimovie** <br> <sub>Movie</sub> | <sub>🟢 Home <br> 🟡 Search <br> 🟢 Detail <br> 🔴 Links</sub> | `▰▰▰▱`<br> **75%** | Search 4/5 <br> Links 0/2 |
-| **IPTV** <br> <sub>Live TV Indonesia (RCTI, SCTV, Trans, ANTV, Metro, Kompas, dll)</sub> | <sub>🟢 Home <br> 🟡 Search <br> 🟢 Detail <br> 🟡 Links</sub> | `▰▰▰▰`<br> **100%** | Search 4/5 <br> Links 3/5 |
+| **Loklok** <br> <sub>Movie, TV Series</sub> | <sub>🔴 Home <br> 🔴 Search <br> 🔵 Detail <br> 🔵 Links</sub> | `▱▱▱▱`<br> **0%** | Home 0/5 <br> Search 0/4, 4 belum terverifikasi |
+| **Moviebox** <br> <sub>Movie, TV Series, Anime, Drama Asia</sub> | <sub>🟢 Home <br> 🔴 Search <br> 🔴 Detail <br> 🔵 Links</sub> | `▰▱▱▱`<br> **33%** | Search 0/5 <br> Detail 0/5 |
+| **Pencurimovie** <br> <sub>Movie</sub> | <sub>🟡 Home <br> 🟡 Search <br> 🟢 Detail <br> 🔴 Links</sub> | `▰▰▰▱`<br> **75%** | Home 5/10 <br> Search 4/5 <br> Links 0/3 |
+| **IPTV** <br> <sub>Live TV Indonesia (RCTI, SCTV, Trans, ANTV, Metro, Kompas, dll)</sub> | <sub>🟢 Home <br> 🟡 Search <br> 🟢 Detail <br> 🟡 Links</sub> | `▰▰▰▰`<br> **100%** | Search 3/5 <br> Links 1/5 |
 
 ### Provider NSFW
 
